@@ -1,2 +1,3 @@
-# niandong-winter-assets
-《未化之雪与冬夜留客》全年龄水晶社风 Galgame 静态画卷资源库 (SFW WebP Assets)
+# 未化之雪与冬夜留客 · 全年龄水晶画卷静态资源库
+
+本仓库仅存放《未化之雪与冬夜留客》角色卡的全年龄（SFW）静态场景背景、角色透明立绘、头像与岁暮冬夜剧情插图（WebP 格式），供 jsDelivr CDN (`testingcf.jsdelivr.net`) 加速加载。
